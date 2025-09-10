@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-//steg1
-//UI
+// steg1
+// UI
 void main() {
   runApp(const Tig333TodoApp());
 }
@@ -44,7 +44,10 @@ class TodoListScreen extends StatelessWidget {
       appBar: AppBar(
         title: const Text(
           'TIG333 TODO',
-          style: TextStyle(fontWeight: FontWeight.bold),
+          style: TextStyle(
+            fontWeight: FontWeight.bold,
+            color: Colors.black87, // ÄNDRING 1
+          ),
         ),
         centerTitle: true,
         backgroundColor: Colors.blueGrey.shade200,
@@ -119,7 +122,7 @@ class TodoListScreen extends StatelessWidget {
                 Expanded(
                   child: TextField(
                     decoration: InputDecoration(
-                      hintText: 'What are you going to do?',
+                      hintText: 'What needs to be done?', // ÄNDRING 2
                       border: OutlineInputBorder(
                         borderRadius: BorderRadius.circular(6),
                       ),
@@ -136,8 +139,11 @@ class TodoListScreen extends StatelessWidget {
                   icon: const Icon(Icons.add),
                   label: const Text("ADD"),
                   style: ElevatedButton.styleFrom(
+                    backgroundColor: Colors.blueGrey, // ÄNDRING 3
                     padding: const EdgeInsets.symmetric(
-                        horizontal: 16, vertical: 14),
+                      horizontal: 16,
+                      vertical: 14,
+                    ),
                   ),
                 ),
               ],
