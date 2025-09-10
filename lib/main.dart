@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 //steg1
+//UI
 void main() {
   runApp(const Tig333TodoApp());
 }
